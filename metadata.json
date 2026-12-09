@@ -1,0 +1,6 @@
+{
+  "name": "NEXORA PLAY",
+  "description": "Play. Think. Discover. Repeat. A premium casual arcade and puzzle gaming platform with 10 playable games.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
